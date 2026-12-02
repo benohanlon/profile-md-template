@@ -20,6 +20,6 @@ CYOA Profile was demoed at [AI Builders LCR](https://www.aibuilderslcr.co.uk/). 
 
 ## What the skill uses
 
-The package contains Markdown instructions and artwork. It registers no tools, hooks, middleware or MCP servers. It includes no executable code, plugin credentials, telemetry or background jobs. The skill reads CVs or work samples you explicitly share and can ask Hermes to fetch the public starter at `hiddenjobs.ai`, the worked example at `benohanlon.md` and sources you provide. Your configured AI provider processes the material. The optional website workflow can run the starter’s Node build and write preview files in your copy of the starter after you request that workflow. Publishing files or sending a prompt requires your approval.
+The package contains Markdown instructions and artwork. It registers no tools, hooks, middleware or MCP servers. It includes no executable code, plugin credentials, telemetry or background jobs. The skill reads CVs or work samples you explicitly share and uses the starter and worked example bundled in the skill’s `references/` folder. It can also consult sources you provide. Your configured AI provider processes the material. The optional website workflow can run the starter’s Node build and write preview files in your copy of the starter after you request that workflow. Publishing files or sending a prompt requires your approval.
 
 [MIT licence](https://github.com/benohanlon/profile-md-template/blob/main/LICENSE)
