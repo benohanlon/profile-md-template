@@ -8,7 +8,7 @@ Enable **CYOA Profile** after installing it. In a fresh session, give Hermes you
 
 Send your profile with a prompt the reader can paste into their AI:
 
-> Read [profile URL] and let me choose where to start.
+> Read [profile URL]. Let me ask a question about this person's work or choose where to start. If you can’t open the profile, ask me to paste or upload the Markdown.
 
 They can ask a direct question or explore the starting choices. You can share the Markdown as an attachment or publish it with the [optional website starter](https://github.com/benohanlon/profile-md-template).
 
