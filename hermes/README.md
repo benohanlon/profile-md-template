@@ -10,7 +10,7 @@ Send your profile with a prompt the reader can paste into their AI:
 
 > Read [profile URL]. Let me ask a question about this person's work or choose where to start. If you can’t open the profile, ask me to paste or upload the Markdown.
 
-They can ask a direct question or explore the starting choices. You can share the Markdown as an attachment or publish it with the [optional website starter](https://github.com/benohanlon/profile-md-template).
+They direct their own AI and can ask a direct question, challenge the claims or explore the starting choices. You can share the Markdown as an attachment or publish it with the [optional website starter](https://github.com/benohanlon/profile-md-template). Include supporting files or use evidence links the recipient can open. Before sharing, try one real question in a fresh chat with only that material and follow the answer to its source.
 
 ## Test a worked example
 
