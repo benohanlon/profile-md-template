@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cyoa-profile",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build a Choose Your Own Adventure profile.md to share alongside your CV or in a follow-up.",
   "author": {
     "name": "Ben O’Hanlon"

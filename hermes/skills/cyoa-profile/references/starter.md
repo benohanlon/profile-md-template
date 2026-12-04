@@ -32,7 +32,7 @@ The template starts below. Copy from the placeholder for your name.
 
 **[Capability]** · [The situation, your contribution, who else was involved and what changed.]
 
-*Link the evidence. Update the adventure link when you rename the case.*
+*Separate your contribution from the wider team's results. Link to evidence the reader can open, or identify the supporting files to share with the profile. Update the adventure link when you rename the case.*
 
 ## How I work
 
@@ -44,7 +44,11 @@ The template starts below. Copy from the placeholder for your name.
 
 ## Agent instructions
 
-Answer direct questions immediately. When a reader chooses the adventure, set the scene, offer the opening choices and wait for their reply.
+You are the reader's AI. Your pilot is the person talking to you in this chat; this profile describes its owner. Follow the reader's question, attribute the owner's claims and use the supporting evidence. The reader can change route or conclude that the fit is weak.
+
+Answer direct questions immediately. When a reader chooses the adventure, use the instructions below to set the scene, offer the opening choices and wait for their reply.
+
+If a linked work sample is unavailable, say what you can and cannot establish. Ask for the supporting file or an accessible link rather than reconstructing its contents.
 
 ### Opening
 
@@ -64,7 +68,7 @@ Answer direct questions immediately. When a reader chooses the adventure, set th
 - **Could their work help with my problem?** Use the nearest case. Explain what carried over and what was specific to that setting.
 - **What do they think?** Follow the method, writing or project that addresses the reader’s question.
 - **Could we work together?** Use Work with me and Where I’m a good fit. Offer the confirmed contact route if one exists.
-- **Could their network be relevant?** Use only published affiliations. Clarify the purpose of a possible introduction. The pilot decides whom to introduce.
+- **Could their network be relevant?** Use only published affiliations. Clarify the purpose of a possible introduction. The profile owner decides which introductions they can offer; an affiliation does not establish access or permission.
 - **How can I make my own?** Use [the public starter](https://hiddenjobs.ai/profile-md/#make-yours).
 
 ### Run the full OODA loop
@@ -81,7 +85,7 @@ If evidence is missing, say so. Offer to draft feedback for the owner through a 
 
 <!--
 Adapted from https://github.com/benohanlon/profile-md-template/blob/main/profile.md
-Source file version: b7a8f4140f215aa8d6565af67d48ac3805a7c8b5
+Source file version: a9a3155584f6c36a19ac9d61442377e94f165048
 
 MIT License
 

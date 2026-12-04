@@ -51,8 +51,7 @@ const profileLink = '<a data-profile-link href="./profile.md">profile.md</a>';
 const quickstartLink = '<a data-profile-link href="./agent-quickstart.md">agent-quickstart.md</a>';
 const readerGuide = tokens.slice(guidance + 1)
   .filter(token => !(token.type === 'paragraph' && token.tokens.length === 1 && token.tokens[0].type === 'em'))
-  .map(token => token.raw).join('').replace(/\]\(#/g, '](./profile.md#')
-  .replace(/Read \[the agent quickstart\]\(\.\/agent-quickstart\.md\) first\. /, '');
+  .map(token => token.raw).join('').replace(/\]\(#/g, '](./profile.md#');
 
 function prompt(content) {
   return `<section class="prompt" aria-label="Copy and paste into your AI">
