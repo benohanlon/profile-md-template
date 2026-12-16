@@ -210,7 +210,7 @@ Each team sees a different part of the same system. A decision can make sense fo
 
 - [Survival of the Sovereign](https://benohanlon.md/writing/README.md#survival-of-the-sovereign) is my series on open technology and the intelligence counter-revolution.
 - [Numbers Come Before Strategy](https://benohanlon.md/writing/numbers-come-before-strategy.md) shows how setting a few shared measures of success before choosing a strategy helps independent teams coordinate their decisions.
-- [Sovereign Harness](https://benohanlon.md/projects/README.md#sovereign-harness) is a personal AI operating system I’m building so people can run fleets of agents, switch models and keep their knowledge and workflows private. It’s in private alpha and being built for open-source release.
+- [Sovereign Harness](https://sovereignharness.io/) is a personal AI operating system I’m building to help you find work, win clients and attract funding. It’s in public alpha. [Open a free profile pack](https://sovereignharness.io/#profile-packs) and try a role in your usual AI.
 - [Reading list](https://benohanlon.md/lists/README.md) collects the books and ideas we return to.
 
 I’m part of [AI Builders LCR](https://luma.com/aibuilderslcr) and the Hermes community on the [Nous Research Discord](https://discord.gg/NousResearch).
